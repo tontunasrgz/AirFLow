@@ -6,7 +6,7 @@ def saludar():
     print("Hola desde Airflow en OpenShift!")
 
 with DAG(
-    dag_id="mi_primer_dag",
+    dag_id="HelloWorld",
     start_date=datetime(2024, 1, 1),
     schedule=None,
     catchup=False,
